@@ -1,18 +1,18 @@
 {
   "username": "priyanshu2068",
-  "fetchedAt": "2026-12-01T09:13:57.252Z",
-  "ranking": 749647,
+  "fetchedAt": "2026-12-02T07:32:10.094Z",
+  "ranking": 749944,
   "solved": {
     "all": 230,
-    "easy": 116,
-    "medium": 98,
+    "easy": 115,
+    "medium": 99,
     "hard": 16
   },
   "total": {
-    "all": 4128,
-    "easy": 979,
-    "medium": 2154,
-    "hard": 995
+    "all": 4129,
+    "easy": 978,
+    "medium": 2155,
+    "hard": 996
   },
   "languages": [
     {
