@@ -1,13 +1,13 @@
 {
   "username": "Priyanshu2068",
-  "fetchedAt": "2026-12-04T18:40:02.412Z",
+  "fetchedAt": "2026-12-05T02:14:12.377Z",
   "totalContributions": 250,
   "publicRepos": 15,
   "followers": 2,
   "following": 2,
   "activeDays": 33,
   "longestStreak": 4,
-  "currentStreak": 1,
+  "currentStreak": 0,
   "maxDay": 56,
   "stars": 0,
   "forks": 1,
@@ -1511,6 +1511,10 @@
       "level": 4
     },
     "2026-11-28": {
+      "count": 0,
+      "level": 0
+    },
+    "2026-12-05": {
       "count": 0,
       "level": 0
     }
