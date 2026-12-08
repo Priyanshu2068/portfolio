@@ -1,7 +1,7 @@
 {
   "username": "priyanshu2068",
-  "fetchedAt": "2026-12-08T06:38:16.530Z",
-  "ranking": 752041,
+  "fetchedAt": "2026-12-08T21:43:13.471Z",
+  "ranking": 752428,
   "solved": {
     "all": 230,
     "easy": 115,
@@ -9,10 +9,10 @@
     "hard": 16
   },
   "total": {
-    "all": 4137,
+    "all": 4138,
     "easy": 979,
     "medium": 2160,
-    "hard": 998
+    "hard": 999
   },
   "languages": [
     {

@@ -1,8 +1,8 @@
 {
   "username": "Priyanshu2068",
-  "fetchedAt": "2026-12-08T06:38:17.773Z",
-  "totalContributions": 256,
-  "publicRepos": 15,
+  "fetchedAt": "2026-12-08T21:43:14.889Z",
+  "totalContributions": 252,
+  "publicRepos": 16,
   "followers": 2,
   "following": 2,
   "activeDays": 34,
@@ -23,6 +23,10 @@
     {
       "name": "Python",
       "count": 2
+    },
+    {
+      "name": "TypeScript",
+      "count": 1
     },
     {
       "name": "Dockerfile",
@@ -667,8 +671,8 @@
       "level": 0
     },
     "2026-12-08": {
-      "count": 0,
-      "level": 0
+      "count": 7,
+      "level": 2
     },
     "2025-12-10": {
       "count": 3,
@@ -1267,8 +1271,8 @@
       "level": 0
     },
     "2026-10-23": {
-      "count": 9,
-      "level": 4
+      "count": 0,
+      "level": 0
     },
     "2026-10-30": {
       "count": 0,
@@ -1475,8 +1479,8 @@
       "level": 0
     },
     "2026-10-24": {
-      "count": 9,
-      "level": 4
+      "count": 7,
+      "level": 2
     },
     "2026-10-31": {
       "count": 0,
