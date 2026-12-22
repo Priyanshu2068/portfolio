@@ -1,8 +1,8 @@
 {
   "username": "Priyanshu2068",
-  "fetchedAt": "2026-12-21T22:21:47.231Z",
+  "fetchedAt": "2026-12-22T05:25:26.933Z",
   "totalContributions": 251,
-  "publicRepos": 0,
+  "publicRepos": 16,
   "followers": 2,
   "following": 2,
   "activeDays": 34,
@@ -10,8 +10,33 @@
   "currentStreak": 0,
   "maxDay": 56,
   "stars": 0,
-  "forks": 0,
-  "languages": [],
+  "forks": 1,
+  "languages": [
+    {
+      "name": "JavaScript",
+      "count": 8
+    },
+    {
+      "name": "HTML",
+      "count": 3
+    },
+    {
+      "name": "Python",
+      "count": 2
+    },
+    {
+      "name": "TypeScript",
+      "count": 1
+    },
+    {
+      "name": "Dockerfile",
+      "count": 1
+    },
+    {
+      "name": "CSS",
+      "count": 1
+    }
+  ],
   "calendar": {
     "2025-12-21": {
       "count": 0,
@@ -642,6 +667,10 @@
       "level": 2
     },
     "2026-12-15": {
+      "count": 0,
+      "level": 0
+    },
+    "2026-12-22": {
       "count": 0,
       "level": 0
     },
